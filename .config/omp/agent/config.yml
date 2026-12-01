@@ -19,6 +19,7 @@ terminal:
   showProgress: true
 tui:
   tight: true
+  reactions: true
 advisor:
   enabled: true
 tools:
@@ -43,6 +44,7 @@ task:
     task: "on"
 composer:
   shape: box
+  tokenRate: true
 security:
   enabled: true
 display:
@@ -51,3 +53,6 @@ followUpMode: one-at-a-time
 steeringMode: one-at-a-time
 update:
   auto: false
+hideThinkingBlock: false
+dev:
+  autoqaConsent: granted

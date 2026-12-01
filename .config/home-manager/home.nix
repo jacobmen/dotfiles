@@ -44,6 +44,7 @@
     rclone
     ripgrep
     ruby
+    sqlite
     tmux
     ugit
     yazi
