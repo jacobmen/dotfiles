@@ -19,7 +19,7 @@ terminal:
   showProgress: true
 tui:
   tight: true
-  reactions: true
+  reactions: false
 advisor:
   enabled: true
 tools:
