@@ -11,12 +11,15 @@
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    bookokrat.url = "github:bugzmanov/bookokrat";
   };
 
   outputs = {
+    self,
     nixpkgs,
     home-manager,
     nix-index-database,
+    bookokrat,
     ...
   }: let
     system = "x86_64-linux";
@@ -32,8 +35,7 @@
         ./home.nix
       ];
 
-      # Optionally use extraSpecialArgs
-      # to pass through arguments to home.nix
+      extraSpecialArgs = { inputs = self.inputs; };
     };
   };
 }

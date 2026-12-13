@@ -32,6 +32,9 @@
   fonts.fontconfig.enable = true;
 
   home.packages = with pkgs; [
+    # Applications
+    inputs.bookokrat.packages.${pkgs.system}.default
+
     # Dev tools
     bat
     comma

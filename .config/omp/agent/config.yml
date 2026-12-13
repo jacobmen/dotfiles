@@ -1,5 +1,5 @@
 modelRoles:
-  default: openrouter/z-ai/glm-5.3-flash:max
+  default: openrouter/z-ai/glm-5.3-flash:high
   smol: openrouter/z-ai/glm-5.3-flash:high
   slow: openrouter/z-ai/glm-5.3-flash:max
   plan: openrouter/z-ai/glm-5.3-flash:max
