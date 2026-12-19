@@ -38,7 +38,7 @@ github:
 browser:
   enabled: false
 secrets:
-  enabled: true
+  enabled: on
 task:
   agentAdvisor:
     task: "on"
@@ -48,7 +48,11 @@ composer:
 security:
   enabled: true
 display:
-  showTokenUsage: false
+  usage:
+    items:
+      - turn.time
+      - turn.tokens
+      - turn.cost
 followUpMode: one-at-a-time
 steeringMode: one-at-a-time
 update:
@@ -56,3 +60,8 @@ update:
 hideThinkingBlock: false
 dev:
   autoqaConsent: granted
+edit:
+  mode: sloppy
+bash:
+  allowCompoundCommands: true
+  gitGuard: true
