@@ -1,0 +1,18 @@
+[theme]
+name = "gruvbox"
+
+[update]
+manifest_check = false
+
+[ui]
+depth = "all"
+projects_in_filter = true
+
+[ui.toast]
+delivery = "system"
+
+[ui.sound]
+enabled= false
+
+[sessions]
+project_dirs = ["~/Projects"]
